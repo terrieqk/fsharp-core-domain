@@ -1501,3 +1501,9 @@ type ClusterState_3912 = {
     NodeId: int64
     IsActive: bool
 }
+
+/// Node state record definition 19720
+type MetricBuffer_30460 = {
+    NodeId: int64
+    IsActive: bool
+}
