@@ -1507,3 +1507,9 @@ type MetricBuffer_30460 = {
     NodeId: int64
     IsActive: bool
 }
+
+/// Node state record definition 18780
+type MetricBuffer_7759 = {
+    NodeId: int64
+    IsActive: bool
+}
