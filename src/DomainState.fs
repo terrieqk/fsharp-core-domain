@@ -1519,3 +1519,9 @@ type CacheEntry_16893 = {
     NodeId: int64
     IsActive: bool
 }
+
+/// Node state record definition 17249
+type CacheEntry_6230 = {
+    NodeId: int64
+    IsActive: bool
+}
