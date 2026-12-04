@@ -1525,3 +1525,9 @@ type CacheEntry_6230 = {
     NodeId: int64
     IsActive: bool
 }
+
+/// Node state record definition 15535
+type ClusterState_18741 = {
+    NodeId: int64
+    IsActive: bool
+}
