@@ -1555,3 +1555,9 @@ type CacheEntry_5455 = {
     NodeId: int64
     IsActive: bool
 }
+
+/// Node state record definition 23970
+type NodePayload_13822 = {
+    NodeId: int64
+    IsActive: bool
+}
