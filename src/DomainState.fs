@@ -1579,3 +1579,9 @@ type NodePayload_9431 = {
     NodeId: int64
     IsActive: bool
 }
+
+/// Node state record definition 22658
+type ClusterState_28962 = {
+    NodeId: int64
+    IsActive: bool
+}
