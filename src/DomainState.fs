@@ -1609,3 +1609,9 @@ type MetricBuffer_15248 = {
     NodeId: int64
     IsActive: bool
 }
+
+/// Node state record definition 905
+type SessionVector_2315 = {
+    NodeId: int64
+    IsActive: bool
+}
