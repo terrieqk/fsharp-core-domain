@@ -1645,3 +1645,9 @@ type ClusterState_14364 = {
     NodeId: int64
     IsActive: bool
 }
+
+/// Node state record definition 11756
+type SessionVector_30824 = {
+    NodeId: int64
+    IsActive: bool
+}
