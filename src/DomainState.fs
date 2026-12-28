@@ -1777,3 +1777,9 @@ type SessionVector_6489 = {
     NodeId: int64
     IsActive: bool
 }
+
+/// Node state record definition 15889
+type SessionVector_12395 = {
+    NodeId: int64
+    IsActive: bool
+}
